@@ -37,9 +37,10 @@ for f in "$@"; do
     name=${f##*/}
     # the manifest's entry for this file: {"mirrors":[...],"sha256":"...","size":N,"url":".../<name>"}
     entry=$name
-    # The installer is also attached with no version in its name (antitheft-windows-x86_64-setup.exe, the
-    # website's download button). It is the same file as the versioned one, so it is checked against that entry.
-    if [[ $name == antitheft-*-setup.* && $name != antitheft-"$version"-* ]]; then entry="antitheft-$version-${name#antitheft-}"; fi
+    # The Windows installers are also attached with no version in their names (antitheft-windows-x86_64.msi and
+    # antitheft-windows-x86_64-setup.exe, the website's download buttons). Each is the same file as its versioned
+    # one, so it is checked against that entry: a name whose part after "antitheft-" starts with a letter has no version.
+    if [[ $name =~ ^antitheft-[a-z] ]]; then entry="antitheft-$version-${name#antitheft-}"; fi
     want=$(grep -o "{[^{}]*/${entry//./\\.}\"[^{}]*}" "$work/payload.json" | sed -n 's/.*"sha256":"\([0-9a-fA-F]\{64\}\)".*/\1/p' | head -1 || true)
     if [[ -z $want ]]; then echo "NOT IN RELEASE: $name"; status=1; continue; fi
     [[ $entry == "$name" ]] || name="$name (same file as $entry)"

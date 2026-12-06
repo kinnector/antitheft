@@ -76,8 +76,10 @@ The screenshots use made-up data.
 ## Install
 
 **Windows 10 and 11:** download the signed installer,
-[antitheft-windows-x86_64-setup.exe](https://github.com/kinnector/antitheft/releases/latest/download/antitheft-windows-x86_64-setup.exe)
-(always the latest release), and run it.
+[antitheft-windows-x86_64.msi](https://github.com/kinnector/antitheft/releases/latest/download/antitheft-windows-x86_64.msi)
+(always the latest release), and run it. The same release also has a setup program,
+[antitheft-windows-x86_64-setup.exe](https://github.com/kinnector/antitheft/releases/latest/download/antitheft-windows-x86_64-setup.exe);
+either one installs the same app.
 
 **macOS and Linux:** not available yet. Join the waitlist on [antitheft.pro](https://antitheft.pro) and we will
 email you when they are.

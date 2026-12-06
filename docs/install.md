@@ -16,16 +16,20 @@ Windows 10 or 11, 64-bit.
 
 **With the installer:**
 
-1. Download `antitheft-<version>-windows-x86_64-setup.exe` from the
-   [latest release](https://github.com/kinnector/antitheft/releases/latest).
+1. Download `antitheft-<version>-windows-x86_64.msi` from the
+   [latest release](https://github.com/kinnector/antitheft/releases/latest). The release also has a setup program,
+   `antitheft-<version>-windows-x86_64-setup.exe`: either one installs the same app, and each can update or replace an
+   install made with the other.
 2. Run it and allow it to make changes (the protection service needs administrator rights).
-3. Open **Antitheft** from the Start menu.
+3. The app opens when the install finishes; later, open **Antitheft** from the Start menu.
+
+For a silent install: `msiexec /i antitheft-<version>-windows-x86_64.msi /qn`.
 
 Windows may show **"Windows protected your PC"** (SmartScreen) while the installer is new. Choose **More info**, check
 that it names the file you downloaded, then **Run anyway**. You can check the file first: see [verify.md](verify.md).
 
-The app uses the Microsoft Edge WebView2 Runtime, which comes with Windows 11 and with Edge on Windows 10. The
-installer tells you if it is missing.
+The app uses the Microsoft Edge WebView2 Runtime, which comes with Windows 11 and with Edge on Windows 10. The setup
+program tells you if it is missing; the MSI does not check.
 
 Running the installer again over an existing install updates it in place.
 

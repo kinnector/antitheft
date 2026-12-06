@@ -56,9 +56,10 @@ if ($openssl) {
 foreach ($f in $Files) {
   $name = Split-Path -Leaf $f
   $entryName = $name
-  # The installer is also attached with no version in its name (antitheft-windows-x86_64-setup.exe, the
-  # website's download button). It is the same file as the versioned one, so it is checked against that entry.
-  if ($name -like 'antitheft-*-setup.*' -and $name -notlike "antitheft-$($manifest.version)-*") {
+  # The Windows installers are also attached with no version in their names (antitheft-windows-x86_64.msi and
+  # antitheft-windows-x86_64-setup.exe, the website's download buttons). Each is the same file as its versioned
+  # one, so it is checked against that entry: a name whose part after "antitheft-" starts with a letter has no version.
+  if ($name -cmatch '^antitheft-[a-z]') {
     $entryName = "antitheft-$($manifest.version)-" + $name.Substring('antitheft-'.Length)
   }
   $entry = $manifest.files.PSObject.Properties.Value | Where-Object { ([string]$_.url).Split('/')[-1] -eq $entryName } | Select-Object -First 1
