@@ -20,7 +20,7 @@ so we can fix it.
 ### Does it work without a subscription?
 
 Yes, in **watching only** mode: it shows everything that reaches for your vaults, and stops nothing. A subscription is
-$100 a year, one price for all your computers (fair use), with 14 days money back.
+$10 a month or $100 a year, one price for all your computers (fair use), with 14 days money back.
 
 ### Does it slow down my computer?
 
@@ -33,19 +33,22 @@ check the file first: [verify.md](verify.md).
 
 ### Does antitheft send my files anywhere?
 
-It does its work on your computer and doesn't upload your files. It talks to our server to sign you in, check your
-subscription and fetch the list of apps it knows, and to GitHub (or our mirror) for updates. Reports about alerts are
-sent only if you turn on **Help improve antitheft**. The details are in the [Privacy policy](https://antitheft.pro/privacy/).
+It does its work on your computer and doesn't upload your files or their contents. It talks to our server to sign you
+in, check your subscription and fetch the list of apps it knows, and to GitHub (or our mirror) for updates.
+
+It also sends us reports about what antitheft blocked or allowed. They are part of how antitheft works and can't be
+turned off: they are how we find and fix a decision it got wrong. The details are in the
+[Privacy policy](https://antitheft.pro/privacy/).
 
 ### Why do I need to sign in?
 
-Your subscription is on your account, and it follows you: every computer you sign in to with that account is covered,
-up to the number of computers you pay for.
+Your subscription is on your account, and it follows you: every computer you sign in to with that account is covered
+(fair use).
 
 ### Is the source code available?
 
-Not publicly. This repository holds antitheft's releases, documentation and issue tracker. You may examine antitheft
-itself on computers you own (decompile it, debug it, watch its network traffic): see [SECURITY.md](../SECURITY.md).
+No. This repository holds antitheft's releases, documentation and issue tracker. Our terms do not allow reverse
+engineering antitheft: see [SECURITY.md](../SECURITY.md).
 
 ### Can I use it at work?
 

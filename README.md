@@ -57,7 +57,7 @@ knows your apps.
 | **2FA apps** | Authy, Ente Auth, Proton Authenticator and authenticator browser extensions |
 | **Cloud storage logins** | Dropbox, MEGA, Nextcloud, pCloud, Syncthing, rclone |
 | **Wallet apps' identity** | Every wallet app, hardware wallet companions included (Ledger Wallet, Trezor Suite, BitBoxApp...), is checked against its signed release. A replaced copy is marked **Hijacked** and kept away from the wallet |
-| **Supply chain** | antitheft doesn't judge a package, it stops what a bad one does: a malicious npm, pip or cargo package that reaches for your wallets or passwords is stopped, and a start-up entry it adds to stay on your computer is flagged. Every package install is on the record with what it touched |
+| **Supply chain** | antitheft doesn't judge a package, it stops what a bad one does: a malicious npm, pip or cargo package that reaches for your wallets or passwords is stopped, and a start-up entry that stands out is listed under **Needs a look**. Installs with npm, pip, cargo and other developer package managers are on the record |
 
 Developer keys (SSH keys, AWS and other cloud credentials, `.env` files, git and registry tokens) are on the record: you
 see which program read each one, and when. The full list, per system: [docs/what-it-protects.md](docs/what-it-protects.md).
@@ -107,7 +107,7 @@ How it works and how to do it by hand: [docs/verify.md](docs/verify.md).
 
 ## Price
 
-**$100 a year, one price for all your computers** (fair use). Renews yearly, cancel any time, money back within 14 days. Without a subscription
+**$10 a month, or $100 a year, one price for all your computers** (fair use). Renews until you cancel, cancel any time, money back within 14 days. Without a subscription
 antitheft runs in watching-only mode: it shows everything that reaches for your files, and stops nothing.
 For a company, or more computers than fair use covers, write to [business@antitheft.pro](mailto:business@antitheft.pro).
 
@@ -120,7 +120,7 @@ it guards the files malware goes for, and lets only their own apps in. It works 
 from the alert. If antitheft keeps getting one of your apps wrong, [tell us](https://github.com/kinnector/antitheft/issues/new?template=false-alert.yml).
 
 **Why is the source code not here?** This repository holds antitheft's releases, documentation and issue tracker.
-The source code is not public. You are welcome to examine antitheft itself on your own computer: see
+The source code is not public, and our terms do not allow reverse engineering antitheft: see
 [SECURITY.md](SECURITY.md).
 
 More in the [FAQ](docs/faq.md).

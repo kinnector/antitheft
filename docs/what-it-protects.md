@@ -2,9 +2,8 @@
 
 antitheft does two things with the files on your computer that thieves go for:
 
-- **Kept for their own app.** Only the app that owns the file may open it. On Linux, with kernel protection on, any
-  other program is refused before the file opens. On Windows and macOS, a program that touches it is stopped. Either
-  way you get an alert naming the program, where it came from and what it reached for.
+- **Kept for their own app.** Only the app that owns the file may open it. Any other program that reaches for it is
+  stopped, and you get an alert naming the program, where it came from and what it reached for.
 - **On the record.** Every program may open the file, and you see which one did, and when, in the app's Activity.
 
 Apps antitheft finds on your computer are listed under **Vaults** in the app, with what it guards for each.
@@ -34,13 +33,11 @@ settings and browser connection; the `.kdbx` database itself lives wherever you 
 
 **Email**: Thunderbird's saved logins.
 
-**Keyrings**: the desktop keyring files on Linux (GNOME Keyring, KWallet).
-
 ## Identity checks
 
 Every wallet app, hardware wallet companions included (Ledger Wallet, Trezor Suite, BitBoxApp, Keystone, OneKey,
 GridPlus and more), is checked against its signed release. A copy that was replaced is marked **Hijacked** and kept
-away from the wallet. On Linux, a debugger reaching into a protected wallet app is refused.
+away from the wallet.
 
 ## On the record
 
@@ -48,15 +45,14 @@ away from the wallet. On Linux, a debugger reaching into a protected wallet app 
 Vault, Vercel, Netlify, Fly.io, Cloudflare and other cloud tools, `.env` files, git credentials, GitHub and GitLab
 tokens, npm, PyPI and other registry tokens, database client passwords, GnuPG.
 
-On Linux, turn on **SSH hardening** in Settings to keep your private SSH keys for SSH itself.
-
 **Command-line crypto wallets**: Bitcoin Core, Monero CLI, geth, Solana CLI, Foundry, Hardhat and others.
 
-## Start-up places (Linux)
+## Start-up entries and package installs
 
-Start-up entries, systemd units, cron jobs and shell profiles are where malware settles in to stay. On Linux, a
-package install that tries to add one is refused at the file, and any other change shows up under **Auto start**
-for you to look at.
+Start-up entries are where malware settles in to stay. **Auto start** scans them and shows what each one
+runs. What stands out, like a program that starts by itself from an unusual place, is under **Needs a look** in
+Activity. Installs with npm, pip, cargo and other developer package managers are listed under **Supply chain**, and one
+that reached for something it should not have is flagged.
 
 ## What it does not cover
 

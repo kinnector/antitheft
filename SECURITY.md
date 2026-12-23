@@ -10,16 +10,16 @@ Found a security problem in antitheft? Report it privately, never in a public is
 Say what you found, how to reproduce it, which version of antitheft and which operating system you used, and how we
 can reach you.
 
-## What you may examine
+## No reverse engineering
 
-You may examine antitheft in any way you like on computers you own or are allowed to test: decompile it, debug it,
-analyse its network traffic, or have a tool or an AI model analyse it. You do not need to ask us first.
+Our [terms](https://antitheft.pro/terms/) do not allow decompiling, disassembling, debugging or otherwise reverse
+engineering antitheft, or inspecting its network traffic, and do not allow anyone else, or any tool, AI model or AI
+agent, to do it for you. Tell us about what you notice while using antitheft.
 
 Please don't access, change or delete other people's accounts or data, disrupt our servers, publish a problem before we
 had a reasonable time to look at it, or try to trick our team or our users.
 
-The full policy, including our safe harbor for good-faith research: [antitheft.pro/security](https://antitheft.pro/security/).
-We do not run a paid bounty.
+The full policy: [antitheft.pro/security](https://antitheft.pro/security/). We do not run a paid bounty.
 
 ## Supported versions
 
